@@ -1,0 +1,20 @@
+
+# Dependências
+node_modules/
+**/node_modules/
+
+# Builds
+dist/
+**/dist/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+
+# Bancos de dados locais
+*.sqlite
+*.sqlite3
+*.db
